@@ -20,18 +20,17 @@ st.markdown(
 	"""
 	<style>
 	:root {
-		--ink: #f5f7f2;
-		--muted: #a8b2ae;
-		--line: rgba(176, 196, 187, 0.16);
-		--mint: #b8f2d0;
-		--mint-strong: #78d9a7;
-		--coral: #ff9b7a;
+		--ink: #eff6ff;
+		--muted: #a9bad0;
+		--line: rgba(147, 177, 214, 0.2);
+		--blue: #93c5fd;
+		--blue-strong: #60a5fa;
 	}
 	.stApp {
 		background:
-			radial-gradient(circle at 10% -10%, rgba(120, 217, 167, 0.14), transparent 26%),
-			radial-gradient(circle at 94% 8%, rgba(255, 155, 122, 0.10), transparent 22%),
-			#101513;
+			radial-gradient(circle at 10% -10%, rgba(59, 130, 246, 0.2), transparent 27%),
+			radial-gradient(circle at 94% 8%, rgba(14, 165, 233, 0.12), transparent 23%),
+			#0b1220;
 		color: var(--ink);
 	}
 	.main .block-container {
@@ -40,46 +39,46 @@ st.markdown(
 		max-width: 1440px;
 	}
 	[data-testid="stSidebar"] {
-		background: linear-gradient(180deg, #161d1a 0%, #111715 65%, #0e1210 100%);
+		background: linear-gradient(180deg, #142238 0%, #101b2d 65%, #0b1423 100%);
 		border-right: 1px solid var(--line);
 	}
 	section[data-testid="stSidebar"] > div {
 		padding: 1.4rem 1.15rem 1.5rem;
 	}
 	[data-testid="stSidebar"] h2 { letter-spacing: -0.03em; }
-	[data-testid="stSidebar"] h3 { color: var(--mint); font-size: 0.85rem; letter-spacing: 0.01em; }
+	[data-testid="stSidebar"] h3 { color: var(--blue); font-size: 0.85rem; letter-spacing: 0.01em; }
 	[data-testid="stSidebar"] .stCaption { color: var(--muted); }
 	.stButton > button {
 		min-height: 2.7rem;
 		border-radius: 8px;
-		border: 1px solid rgba(184, 242, 208, 0.28);
+		border: 1px solid rgba(147, 197, 253, 0.3);
 		background: rgba(255,255,255,0.045);
 		color: var(--ink);
 		font-weight: 600;
 		transition: border-color 160ms ease, background 160ms ease, transform 160ms ease;
 	}
 	.stButton > button:hover {
-		border-color: var(--mint-strong);
-		background: rgba(184, 242, 208, 0.10);
+		border-color: var(--blue-strong);
+		background: rgba(96, 165, 250, 0.14);
 		box-shadow: 0 10px 28px rgba(0,0,0,0.20);
 		transform: translateY(-1px);
 	}
-	.stButton > button[kind="primary"] { background: var(--mint); color: #112019; border-color: var(--mint); }
-	.stButton > button[kind="primary"]:hover { background: #d0f8df; border-color: #d0f8df; }
+	.stButton > button[kind="primary"] { background: var(--blue-strong); color: #071426; border-color: var(--blue-strong); }
+	.stButton > button[kind="primary"]:hover { background: #93c5fd; border-color: #93c5fd; }
 	.stTextInput input, .stTextArea textarea, .stSelectbox div[data-baseweb="select"] {
 		border-radius: 8px;
-		background: rgba(7, 12, 10, 0.42);
+		background: rgba(5, 12, 24, 0.52);
 		color: var(--ink);
 		border: 1px solid var(--line);
 	}
-	.stTextInput input:focus, .stTextArea textarea:focus { border-color: var(--mint-strong); box-shadow: 0 0 0 1px var(--mint-strong); }
+	.stTextInput input:focus, .stTextArea textarea:focus { border-color: var(--blue-strong); box-shadow: 0 0 0 1px var(--blue-strong); }
 	.stMetric {
 		background: rgba(255,255,255,0.045);
 		border: 1px solid var(--line);
 		border-radius: 10px;
 		padding: 1rem 1.05rem;
 	}
-	[data-testid="stMetricValue"] { color: var(--mint); letter-spacing: -0.04em; }
+	[data-testid="stMetricValue"] { color: var(--blue); letter-spacing: -0.04em; }
 	[data-testid="stMetricLabel"] { color: var(--muted); }
 	.score-rating {
 		display: inline-flex;
@@ -104,12 +103,12 @@ st.markdown(
 	}
 	.grade-label { color: var(--ink); font-size: 1.65rem; font-weight: 750; }
 	.score-rating--large { margin-top: 0; padding: 0.55rem 1.3rem; font-size: 1.35rem; }
-	.score-rating--very-poor { background: #dc2626; color: #fff; }
-	.score-rating--poor { background: #ff1744; color: #fff; box-shadow: 0 0 14px rgba(255, 23, 68, 0.32); }
-	.score-rating--fair { background: #f59e0b; color: #241500; }
-	.score-rating--good-yellow { background: #ffe600; color: #252000; }
-	.score-rating--good-green, .score-rating--excellent, .score-rating--perfect { background: #22c55e; color: #06210f; }
-	.score-rating--perfect-neon { background: #39ff14; color: #06210f; box-shadow: 0 0 16px rgba(57, 255, 20, 0.4); }
+	.score-rating--very-poor { background: #1e293b; color: #f8fafc; border: 1px solid #334155; }
+	.score-rating--poor { background: #1d4ed8; color: #fff; box-shadow: 0 0 14px rgba(37, 99, 235, 0.28); }
+	.score-rating--fair { background: #2563eb; color: #fff; }
+	.score-rating--good-yellow { background: #38bdf8; color: #071426; }
+	.score-rating--good-green, .score-rating--excellent, .score-rating--perfect { background: #60a5fa; color: #071426; }
+	.score-rating--perfect-neon { background: #93c5fd; color: #071426; box-shadow: 0 0 16px rgba(147, 197, 253, 0.35); }
 	[data-testid="stChatMessage"] {
 		border: 1px solid var(--line);
 		border-radius: 10px;
@@ -128,7 +127,7 @@ st.markdown(
 		line-height: 1.65;
 	}
 	.chat-user {
-		background: rgba(184, 242, 208, 0.07);
+		background: rgba(96, 165, 250, 0.1);
 	}
 	.chat-assistant {
 		background: rgba(255,255,255,0.035);
@@ -137,12 +136,12 @@ st.markdown(
 		font-size: 0.72rem;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--mint-strong);
+		color: var(--blue-strong);
 		margin-bottom: 0.25rem;
 	}
 	[data-testid="stChatInput"] {
-		border-color: rgba(184, 242, 208, 0.32);
-		background: rgba(7, 12, 10, 0.82);
+		border-color: rgba(147, 197, 253, 0.38);
+		background: rgba(5, 12, 24, 0.88);
 	}
 	[data-testid="stPills"] button {
 		border-radius: 999px;
@@ -150,8 +149,8 @@ st.markdown(
 		background: rgba(15,23,42,0.72);
 	}
 	.hero-card {
-		background: linear-gradient(135deg, rgba(184, 242, 208, 0.11), rgba(255, 155, 122, 0.06));
-		border: 1px solid rgba(184, 242, 208, 0.22);
+		background: linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(14, 165, 233, 0.08));
+		border: 1px solid rgba(147, 197, 253, 0.25);
 		border-radius: 14px;
 		padding: 1.6rem 1.7rem;
 		margin-bottom: 1.25rem;
@@ -161,7 +160,7 @@ st.markdown(
 		font-size: 0.78rem;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
-		color: var(--mint-strong);
+		color: var(--blue-strong);
 		font-weight: 700;
 		margin-bottom: 0.35rem;
 	}
@@ -201,15 +200,46 @@ st.markdown(
 		padding: 0.45rem 0.8rem;
 		border-radius: 999px;
 		background: rgba(255, 255, 255, 0.045);
-		border: 1px solid rgba(184, 242, 208, 0.23);
-		color: #d9f8e5;
+		border: 1px solid rgba(147, 197, 253, 0.25);
+		color: #dbeafe;
 		font-size: 0.82rem;
 		font-weight: 600;
 	}
 	[data-testid="stHeader"] { background: transparent; }
 	[data-testid="stFileUploaderDropzone"] { border-color: var(--line); background: rgba(255,255,255,0.025); }
-	h1, h2, h3 { letter-spacing: -0.035em; }
-	h2 { margin-top: 1.4rem; }
+	h1, h2, h3 { letter-spacing: -0.035em; color: #f1f5f9; }
+	h1 { font-size: 2.25rem; }
+	h2 { margin-top: 1.6rem; margin-bottom: 0.75rem; font-size: 1.55rem; }
+	h3 { margin-top: 1.1rem; margin-bottom: 0.55rem; font-size: 1.18rem; }
+	[data-testid="stMarkdownContainer"] p,
+	[data-testid="stMarkdownContainer"] li {
+		font-size: 1rem;
+		line-height: 1.72;
+		color: #dce8f8;
+	}
+	[data-testid="stMarkdownContainer"] strong { color: #93c5fd; }
+	[data-testid="stCaptionContainer"] { color: #9fb1c7; }
+	[data-testid="stMetric"] {
+		min-height: 112px;
+		background: linear-gradient(145deg, rgba(20,34,56,0.96), rgba(11,18,32,0.96));
+		border: 1px solid rgba(147,197,253,0.18);
+		border-radius: 12px;
+		padding: 1.15rem;
+	}
+	[data-testid="stVerticalBlockBorderWrapper"] {
+		background: rgba(10, 18, 32, 0.72);
+		border: 1px solid rgba(147,197,253,0.16);
+		border-radius: 12px;
+		padding: 0.55rem 0.75rem;
+	}
+	.hero-card p { color: #dbeafe; }
+	.feature-pill { color: #e0ecff; background: rgba(96,165,250,0.09); }
+	.chat-row { background: #101a2b; border: 1px solid rgba(147,197,253,0.18); }
+	.chat-user { background: rgba(37,99,235,0.18); }
+	.chat-assistant { background: rgba(15,23,42,0.96); }
+	.chat-row, .chat-row * { color: #eaf2ff; }
+	[data-testid="stAlert"] { border-radius: 10px; }
+	[data-testid="stProgressBar"] > div > div > div { background: #60a5fa; }
 	@keyframes fadeUp {
 		from {
 			opacity: 0;
@@ -220,7 +250,6 @@ st.markdown(
 			transform: translateY(0);
 		}
 	}
-	</style>
 	""",
 	unsafe_allow_html=True,
 )
@@ -1435,18 +1464,11 @@ st.markdown(
 	""",
 	unsafe_allow_html=True,
 )
-st.caption("A focused career editor for sharper language, stronger evidence, and better role fit.")
+st.caption("Build a sharper resume, compare it to the role, and review the highest-impact changes.")
 
 with st.sidebar:
 	st.markdown("## Your workspace")
-	st.caption("Local scoring stays on this device. AI mode sends your resume to OpenAI for personalized feedback.")
-	analysis_mode = st.radio(
-		"Analysis mode",
-		["Fast", "Deep think"],
-		horizontal=True,
-		index=0,
-		key="analysis_mode",
-	)
+	st.caption("Local scoring stays on this device. Adding a key enables personalized OpenAI feedback.")
 
 	st.markdown("### Build a resume from your profile")
 	st.button("Load demo profile", type="secondary", width="stretch", on_click=load_demo_data)
@@ -1534,7 +1556,7 @@ with st.sidebar:
 	else:
 		st.caption("Local analysis is ready. Start Ollama to unlock free AI feedback, or add an OpenAI key.")
 	if st.button("Clear analysis", width="stretch"):
-		for key in ("analysis_mode", "analysis_result", "ai_review", "local_review", "analysis_resume", "analysis_job", "chat_messages", "updated_resume_preview", "target_role", "openai_key", "resume_text", "job_description"):
+		for key in ("analysis_result", "ai_review", "local_review", "analysis_resume", "analysis_job", "chat_messages", "updated_resume_preview", "target_role", "openai_key", "resume_text", "job_description"):
 			st.session_state.pop(key, None)
 		st.rerun()
 	st.divider()
@@ -1578,7 +1600,6 @@ with right:
 		key="job_description",
 	)
 
-analysis_mode = st.session_state.get("analysis_mode", "Fast")
 analyze = st.button("Get resume analysis", type="primary", width="stretch", help="Analyze your resume and receive concrete, actionable suggestions")
 
 if analyze or "analysis_result" in st.session_state:
@@ -1602,17 +1623,17 @@ if analyze or "analysis_result" in st.session_state:
 		if analyze:
 			if api_key:
 				review_source = "OpenAI"
-				spinner_text = "Deep-thinking through your resume and target fit..." if analysis_mode == "Deep think" else "Checking your resume fit and improving the strongest signals..."
+				spinner_text = "Checking your resume fit and improving the strongest signals..."
 				with st.spinner(spinner_text):
 					try:
-						ai_review = request_ai_review(resume_text, job_description, api_key, mode=analysis_mode)
+						ai_review = request_ai_review(resume_text, job_description, api_key, mode="Fast")
 					except (AIServiceError, requests.RequestException, KeyError, TypeError, ValueError) as error:
 						st.warning(f"OpenAI review unavailable: {error}. Showing the local analysis instead.")
-			elif local_model_available(OLLAMA_MODEL if analysis_mode == "Deep think" else OLLAMA_FAST_MODEL):
+			elif local_model_available(OLLAMA_FAST_MODEL):
 				review_source = "Local AI"
 				with st.spinner("Your local resume model is reviewing the evidence and role fit..."):
 					try:
-						ai_review = request_local_review(resume_text, job_description, mode=analysis_mode)
+						ai_review = request_local_review(resume_text, job_description, mode="Fast")
 					except (AIServiceError, requests.RequestException, KeyError, TypeError, ValueError) as error:
 						st.warning(f"Local AI review unavailable: {error}. Showing the local analysis instead.")
 		if analyze:
@@ -1791,13 +1812,13 @@ if st.session_state.get("analysis_result") or (resume_text.strip() and job_descr
 						st.session_state["chat_messages"],
 						api_key,
 					)
-				elif local_model_available(OLLAMA_MODEL if analysis_mode == "Deep think" else OLLAMA_FAST_MODEL):
+				elif local_model_available(OLLAMA_FAST_MODEL):
 					answer = request_local_chat(
 						st.session_state["analysis_resume"],
 						st.session_state["analysis_job"],
 						st.session_state.get("ai_review") or st.session_state.get("local_review", {}),
 						st.session_state["chat_messages"],
-						analysis_mode,
+						"Fast",
 					)
 				else:
 					answer = local_resume_chat_answer(
